@@ -64,3 +64,7 @@
 
 /* Telefone preenchido no ícone do WhatsApp flutuante */
 .floating-wa .whatsapp-symbol path:nth-child(2){fill:#fff!important;stroke:none!important}
+
+
+/* Telefone preenchido também no ícone do botão principal */
+.link-button .button-icon .whatsapp-symbol path:nth-child(2){fill:#fff!important;stroke:none!important}
