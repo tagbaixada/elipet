@@ -104,3 +104,39 @@ footer{
   -webkit-backdrop-filter:blur(10px);
 }
 @media(prefers-reduced-motion:reduce){body{background-attachment:scroll}}
+
+
+/* Slogan sem faixa, com mais destaque */
+.slogan{
+  background:transparent!important;
+  backdrop-filter:none!important;
+  -webkit-backdrop-filter:none!important;
+  padding:10px 16px 18px!important;
+  color:#fff!important;
+  font-size:clamp(1.2rem,3.2vw,1.7rem)!important;
+  line-height:1.25;
+  text-shadow:0 2px 9px rgba(0,0,0,.65),0 1px 2px rgba(0,0,0,.5);
+}
+
+/* Visualizador de Stories */
+.story-rail{
+  position:relative;display:block!important;width:min(100%,430px);
+  height:min(72vh,620px);min-height:420px;margin:0 auto;padding:0!important;
+  overflow:hidden;border-radius:24px;background:#173c31;
+  box-shadow:0 12px 30px rgba(0,0,0,.2);touch-action:pan-y;
+}
+.story-rail .story{display:none!important}
+.story-stage-image{display:block;width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-drag:none;animation:story-image-in .35s ease both}
+@keyframes story-image-in{from{opacity:.72;transform:scale(1.025)}to{opacity:1;transform:scale(1)}}
+.story-progress{position:absolute;z-index:3;top:12px;left:12px;right:12px;display:flex;gap:4px}
+.story-progress-segment{height:3px;flex:1;overflow:hidden;border-radius:8px;background:rgba(255,255,255,.42)}
+.story-progress-fill{display:block;width:0;height:100%;background:#fff}
+.story-progress-segment.is-done .story-progress-fill{width:100%}
+.story-progress-segment.is-active .story-progress-fill{animation:story-progress var(--story-duration,5s) linear forwards}
+@keyframes story-progress{to{width:100%}}
+.story-tap-zone{position:absolute;z-index:2;top:24px;bottom:0;width:50%;padding:0;border:0;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.story-tap-zone.previous{left:0}.story-tap-zone.next{right:0}
+.story-tap-zone:focus-visible{outline:3px solid #fff;outline-offset:-5px}
+.story-counter{position:absolute;z-index:3;right:14px;bottom:13px;padding:5px 9px;border-radius:20px;color:#fff;background:rgba(0,0,0,.38);font-size:.75rem;font-weight:700;pointer-events:none}
+@media(max-width:480px){.story-rail{width:100%;height:min(68vh,590px);min-height:390px;border-radius:20px}}
+@media(prefers-reduced-motion:reduce){.story-stage-image{animation:none}.story-progress-segment.is-active .story-progress-fill{animation:none;width:100%}}
