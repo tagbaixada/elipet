@@ -175,3 +175,7 @@ footer{
   opacity:1!important;
   filter:none!important;
 }
+
+
+/* O atalho flutuante também é um botão que abre o formulário */
+button.floating-wa{appearance:none;-webkit-appearance:none;padding:0;margin:0;font:inherit;cursor:pointer}
