@@ -1,5 +1,5 @@
-const dialog=document.querySelector('#bookingDialog'),openBtn=document.querySelector('#openBooking'),closeBtn=document.querySelector('#closeBooking'),form=document.querySelector('#bookingForm'),taxi=document.querySelector('#taxidogFields'),tosa=document.querySelector('#tosaFields');
-openBtn.addEventListener('click',()=>dialog.showModal());closeBtn.addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+const dialog=document.querySelector('#bookingDialog'),openBtn=document.querySelector('#openBooking'),floatingOpenBtn=document.querySelector('#openBookingFloating'),closeBtn=document.querySelector('#closeBooking'),form=document.querySelector('#bookingForm'),taxi=document.querySelector('#taxidogFields'),tosa=document.querySelector('#tosaFields');
+const openBooking=()=>dialog.showModal();openBtn.addEventListener('click',openBooking);floatingOpenBtn.addEventListener('click',openBooking);closeBtn.addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
 const services=()=>[...form.querySelectorAll('input[name="service"]:checked')].map(el=>el.value);
 form.querySelectorAll('input[name="service"]').forEach(el=>el.addEventListener('change',()=>{const selected=services();taxi.hidden=!selected.includes('Táxidog');tosa.hidden=!selected.includes('Tosa');document.querySelector('#number').required=selected.includes('Táxidog')}));
 const cep=document.querySelector('#cep'),cepStatus=document.querySelector('#cepStatus');let cepTimer;
