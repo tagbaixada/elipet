@@ -60,3 +60,7 @@
 
 /* Aumenta mais um pouco o símbolo do WhatsApp flutuante */
 .floating-wa .whatsapp-symbol{width:39px!important;height:39px!important;min-width:39px!important;min-height:39px!important}
+
+
+/* Telefone preenchido no ícone do WhatsApp flutuante */
+.floating-wa .whatsapp-symbol path:nth-child(2){fill:#fff!important;stroke:none!important}
