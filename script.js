@@ -18,7 +18,9 @@ if(storyItems.length){
   function showStory(index){
     storyIndex=(index+storyItems.length)%storyItems.length;clearTimeout(storyTimer);
     const item=storyItems[storyIndex];stageImage.src=item.src;stageImage.alt=item.alt;
-    stageImage.style.animation='none';void stageImage.offsetWidth;stageImage.style.animation='';
+    stageImage.classList.remove('zoom-in','zoom-out');
+    stageImage.style.animation='none';void stageImage.offsetWidth;
+    stageImage.classList.add(storyIndex%2===0?'zoom-in':'zoom-out');
     segments.forEach((segment,i)=>{segment.classList.toggle('is-done',i<storyIndex);segment.classList.toggle('is-active',i===storyIndex)});
     progress.style.setProperty('--story-duration',duration+'ms');
     counter.textContent=(storyIndex+1)+' / '+storyItems.length;
