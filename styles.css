@@ -52,3 +52,7 @@
 
 /* Corrige o WhatsApp do botão flutuante: contorno e telefone visíveis */
 .floating-wa .whatsapp-symbol{fill:none!important;stroke:#fff!important;stroke-width:1.8!important;stroke-linecap:round!important;stroke-linejoin:round!important;filter:none!important}
+
+
+/* Refinamento do ícone flutuante: balão maior e traço mais delicado */
+.floating-wa .whatsapp-symbol{width:35px!important;height:35px!important;min-width:35px!important;min-height:35px!important;stroke-width:1.25!important}
