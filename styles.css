@@ -22,3 +22,8 @@ footer p{color:#245a5d!important}
 .floating-wa{background:#20c766;color:white;width:58px;height:58px}
 .floating-wa svg{width:34px;height:34px}
 @media(max-width:520px){.hero{height:clamp(230px,72vw,330px)}.hero-logo{background-size:contain;background-position:center center}.actions{padding:0 8px}}
+
+/* Ícones de marca em branco sobre pequenos blocos coloridos */
+.secondary .button-icon{background:#286b4d;color:#fff;border-radius:7px;width:30px;height:30px;margin:0 6px}
+.secondary .button-icon svg{width:19px;height:19px}
+.secondary .button-divider{color:#286b4d;opacity:.65}
