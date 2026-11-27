@@ -153,3 +153,11 @@ footer{
 .story-stage-image.zoom-out{animation:story-zoom-out 5s ease-in-out forwards!important}
 @keyframes story-zoom-in{from{transform:scale(1)}to{transform:scale(1.16)}}
 @keyframes story-zoom-out{from{transform:scale(1.16)}to{transform:scale(1)}}
+
+
+/* Subtítulo das avaliações com tipografia mais leve e clara */
+.reviews .section-heading p{
+  color:rgba(255,255,255,.96)!important;
+  font-weight:400!important;
+  text-shadow:0 1px 5px rgba(0,0,0,.42);
+}
