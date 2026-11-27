@@ -68,3 +68,39 @@
 
 /* Telefone preenchido também no ícone do botão principal */
 .link-button .button-icon .whatsapp-symbol path:nth-child(2){fill:#fff!important;stroke:none!important}
+
+
+/* Background fotográfico em toda a página e componentes translúcidos */
+html{min-height:100%;background:#eaf4f0}
+body{
+  min-height:100vh;
+  background-image:linear-gradient(rgba(15,48,43,.16),rgba(15,48,43,.16)),url('/images/background.jpg');
+  background-position:center top;
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+}
+.hero{background:transparent!important}
+.slogan{background:rgba(255,250,240,.58)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.ticker{background:rgba(242,208,79,.78)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+main{background:transparent}
+.link-button{
+  background:rgba(24,91,94,.48)!important;
+  border:1px solid rgba(255,255,255,.52)!important;
+  box-shadow:0 5px 18px rgba(0,0,0,.12)!important;
+  backdrop-filter:blur(12px)!important;
+  -webkit-backdrop-filter:blur(12px)!important;
+}
+.link-button:hover{background:rgba(17,75,80,.62)!important}
+.story,.review-card,.rating-summary,.nap{
+  background:rgba(255,255,255,.72);
+  border-color:rgba(255,255,255,.58);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+}
+footer{
+  background:rgba(1,237,244,.58)!important;
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+}
+@media(prefers-reduced-motion:reduce){body{background-attachment:scroll}}
