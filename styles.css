@@ -48,3 +48,7 @@
 .link-button .button-icon .whatsapp-symbol,.floating-wa .whatsapp-symbol{display:block!important;width:26px!important;height:26px!important;min-width:26px;min-height:26px;object-fit:contain;opacity:1!important;visibility:visible!important;filter:brightness(0) invert(1)!important}
 .floating-wa .whatsapp-symbol{width:31px!important;height:31px!important;min-width:31px;min-height:31px}
 .floating-wa{display:flex!important;align-items:center;justify-content:center}
+
+
+/* Corrige o WhatsApp do botão flutuante: contorno e telefone visíveis */
+.floating-wa .whatsapp-symbol{fill:none!important;stroke:#fff!important;stroke-width:1.8!important;stroke-linecap:round!important;stroke-linejoin:round!important;filter:none!important}
