@@ -15,3 +15,14 @@
 .link-button .button-label{font-weight:700;line-height:1.2;flex:1}
 .link-button .button-arrow{font-size:26px;line-height:1;margin-left:12px;color:#fff;font-weight:700}
 .link-button .google-outline{font-family:Arial,sans-serif;font-weight:800;font-size:22px}
+
+/* Refinos de faixa, marca no rodapé e ícones WhatsApp */
+.ticker{padding:6px 0!important;font-size:.88rem!important;font-weight:650!important;line-height:1.2}
+.ticker-track{font-size:inherit!important;font-weight:650!important}
+.ticker-track span{padding-right:18px}
+.footer-brand{display:flex;justify-content:center;align-items:center;letter-spacing:0;margin:0 auto 16px}
+.footer-brand img{display:block;width:min(210px,58vw);height:76px;object-fit:contain;mix-blend-mode:multiply}
+.link-button .button-icon svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.floating-wa{width:58px;height:58px}
+.floating-wa svg{width:30px;height:30px;display:block;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:480px){.ticker{padding:5px 0!important;font-size:.82rem!important}.footer-brand img{height:68px}}
